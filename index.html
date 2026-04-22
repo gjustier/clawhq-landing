@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClawHQ - AI Agents That Work While You Sleep</title>
+  <meta name="description" content="ClawHQ builds, deploys, and manages custom AI agents for your business. No code. No complexity. Just results.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script defer data-website-id="dfid_viu9d0tivLjYTBbUcgfFH" data-domain="clawhq.online" src="https://datafa.st/js/script.js"></script>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #06b6d4;
+      --accent-hover: #0891b2;
+      --text: #1e293b;
+      --text-light: #64748b;
+      --bg: #ffffff;
+      --bg-alt: #f8fafc;
+      --border: #e2e8f0;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; color: var(--text); line-height: 1.6; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    nav { position: fixed; top: 0; width: 100%; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 1000; }
+    .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+    .logo { font-weight: 800; font-size: 1.5rem; color: var(--primary); text-decoration: none; }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 32px; align-items: center; }
+    .nav-links a { text-decoration: none; color: var(--text-light); font-weight: 500; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+    .lang-toggle { background: var(--bg-alt); border: 1px solid var(--border); padding: 6px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; cursor: pointer; color: var(--text); }
+    .hero { background: var(--primary); color: white; padding: 160px 0 120px; text-align: center; }
+    .hero h1 { font-size: 3.5rem; font-weight: 800; line-height: 1.1; margin-bottom: 24px; max-width: 800px; margin-left: auto; margin-right: auto; }
+    .hero p { font-size: 1.25rem; color: #94a3b8; max-width: 600px; margin: 0 auto 40px; }
+    .cta-button { display: inline-block; background: var(--accent); color: white; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem; transition: background 0.2s; border: none; cursor: pointer; }
+    .cta-button:hover { background: var(--accent-hover); }
+    .cta-secondary { display: inline-block; background: transparent; color: white; padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 1rem; border: 1px solid rgba(255,255,255,0.3); margin-left: 16px; transition: background 0.2s; }
+    .cta-secondary:hover { background: rgba(255,255,255,0.1); }
+    .section { padding: 100px 0; }
+    .section-alt { background: var(--bg-alt); }
+    .section h2 { font-size: 2.5rem; font-weight: 700; margin-bottom: 16px; text-align: center; }
+    .section-subtitle { text-align: center; color: var(--text-light); font-size: 1.1rem; max-width: 600px; margin: 0 auto 60px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+    .card { background: white; border: 1px solid var(--border); border-radius: 12px; padding: 32px; }
+    .card h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 12px; }
+    .card p { color: var(--text-light); font-size: 0.95rem; }
+    .icon { width: 48px; height: 48px; background: var(--bg-alt); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-size: 1.5rem; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; max-width: 900px; margin: 0 auto; }
+    .pricing-card { background: white; border: 1px solid var(--border); border-radius: 12px; padding: 40px 32px; text-align: center; position: relative; }
+    .pricing-card.featured { border: 2px solid var(--accent); }
+    .pricing-card .badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--accent); color: white; padding: 4px 16px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; }
+    .pricing-card h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: 8px; }
+    .price { font-size: 3rem; font-weight: 800; color: var(--primary); margin: 16px 0; }
+    .price span { font-size: 1rem; font-weight: 400; color: var(--text-light); }
+    .pricing-card ul { list-style: none; text-align: left; margin: 24px 0; }
+    .pricing-card ul li { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 0.9rem; color: var(--text-light); }
+    .pricing-card ul li:before { content: "\2713"; color: var(--accent); font-weight: 700; margin-right: 8px; }
+    .case-study { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; max-width: 1000px; margin: 0 auto; }
+    .case-study-text h3 { font-size: 2rem; font-weight: 700; margin-bottom: 16px; }
+    .case-study-text p { color: var(--text-light); margin-bottom: 16px; }
+    .case-study-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px; }
+    .stat { background: var(--bg-alt); padding: 20px; border-radius: 8px; }
+    .stat-number { font-size: 1.75rem; font-weight: 800; color: var(--accent); }
+    .stat-label { font-size: 0.85rem; color: var(--text-light); }
+    footer { background: var(--primary); color: #94a3b8; padding: 60px 0 30px; text-align: center; }
+    footer a { color: #cbd5e1; text-decoration: none; }
+    .hidden { display: none; }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.25rem; }
+      .case-study { grid-template-columns: 1fr; }
+      .nav-links a { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="/" class="logo">Claw<span>HQ</span></a>
+      <div class="nav-links">
+        <a href="#how" data-en="How It Works" data-fr="Comment ça marche">How It Works</a>
+        <a href="#pricing" data-en="Pricing" data-fr="Tarifs">Pricing</a>
+        <a href="#case" data-en="Case Study" data-fr="Étude de cas">Case Study</a>
+        <button class="lang-toggle" onclick="toggleLang()">EN / FR</button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <h1 data-en="AI Agents That Work While You Sleep" data-fr="Des Agents IA Qui Travaillent Pendant Que Vous Dormez">AI Agents That Work While You Sleep</h1>
+      <p data-en="ClawHQ builds, deploys, and manages custom AI agents for your business. No code. No complexity. Just results." data-fr="ClawHQ construit, déploie et gère des agents IA sur mesure pour votre entreprise. Sans code. Sans complexité. Juste des résultats.">ClawHQ builds, deploys, and manages custom AI agents for your business. No code. No complexity. Just results.</p>
+      <div>
+        <a href="#pricing" class="cta-button" data-en="Book a Free Audit" data-fr="Auditer Gratuitement">Book a Free Audit</a>
+        <a href="#case" class="cta-secondary" data-en="See How It Works" data-fr="Voir Comment ça Marche">See How It Works</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="container">
+      <h2 data-en="How It Works" data-fr="Comment ça marche">How It Works</h2>
+      <p class="section-subtitle" data-en="From idea to running agent in 48 hours." data-fr="De l'idée à l'agent opérationnel en 48 heures.">From idea to running agent in 48 hours.</p>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon">💡</div>
+          <h3 data-en="1. We Design" data-fr="1. Nous Concevons">1. We Design</h3>
+          <p data-en="You tell us what repetitive task drains your team. We design an AI agent that handles it end-to-end." data-fr="Vous nous dites quelle tâche répétitive draine votre équipe. Nous concevons un agent IA qui la gère de A à Z.">You tell us what repetitive task drains your team. We design an AI agent that handles it end-to-end.</p>
+        </div>
+        <div class="card">
+          <div class="icon">⚙️</div>
+          <h3 data-en="2. We Build & Deploy" data-fr="2. Nous Construisons et Déployons">2. We Build & Deploy</h3>
+          <p data-en="We write the code, configure the infrastructure, and deploy your agent to secure cloud servers. You get a dashboard to monitor it." data-fr="Nous écrivons le code, configurons l'infrastructure et déployons votre agent sur des serveurs cloud sécurisés. Vous obtenez un tableau de bord pour le surveiller.">We write the code, configure the infrastructure, and deploy your agent to secure cloud servers. You get a dashboard to monitor it.</p>
+        </div>
+        <div class="card">
+          <div class="icon">📈</div>
+          <h3 data-en="3. You Get Results" data-fr="3. Vous Obtenez des Résultats">3. You Get Results</h3>
+          <p data-en="Your agent runs 24/7. It writes content, scrapes leads, answers queries - whatever you designed it to do. We maintain it." data-fr="Votre agent tourne 24h/24. Il rédige du contenu, scrape des leads, répond aux demandes - tout ce que vous lui avez demandé. Nous le maintenons.">Your agent runs 24/7. It writes content, scrapes leads, answers queries - whatever you designed it to do. We maintain it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="pricing">
+    <div class="container">
+      <h2 data-en="Simple Pricing" data-fr="Tarifs Simples">Simple Pricing</h2>
+      <p class="section-subtitle" data-en="No setup fees. Cancel anytime." data-fr="Pas de frais d'installation. Annulation à tout moment.">No setup fees. Cancel anytime.</p>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3 data-en="Starter" data-fr="Démarrage">Starter</h3>
+          <div class="price">£149<span>/mo</span></div>
+          <p style="color: var(--text-light); font-size: 0.9rem;" data-en="Pre-built agent template on shared infrastructure." data-fr="Modèle d'agent pré-construit sur infrastructure partagée.">Pre-built agent template on shared infrastructure.</p>
+          <ul>
+            <li data-en="1 pre-built agent" data-fr="1 agent pré-construit">1 pre-built agent</li>
+            <li data-en="Shared hosting" data-fr="Hébergement partagé">Shared hosting</li>
+            <li data-en="Weekly email reports" data-fr="Rapports hebdomadaires par email">Weekly email reports</li>
+            <li data-en="Email support" data-fr="Support par email">Email support</li>
+          </ul>
+          <a href="mailto:g@digisys.agency?subject=ClawHQ%20Starter%20Enquiry" class="cta-button" style="width: 100%;" data-en="Get Started" data-fr="Commencer">Get Started</a>
+        </div>
+        <div class="pricing-card featured">
+          <div class="badge" data-en="MOST POPULAR" data-fr="PLUS POPULAIRE">MOST POPULAR</div>
+          <h3 data-en="Pro" data-fr="Pro">Pro</h3>
+          <div class="price">£299<span>/mo</span></div>
+          <p style="color: var(--text-light); font-size: 0.9rem;" data-en="Custom agent + dedicated VM. Built for your exact workflow." data-fr="Agent personnalisé + VM dédiée. Construit pour votre flux de travail exact.">Custom agent + dedicated VM. Built for your exact workflow.</p>
+          <ul>
+            <li data-en="1 custom agent" data-fr="1 agent personnalisé">1 custom agent</li>
+            <li data-en="Dedicated VM" data-fr="VM dédiée">Dedicated VM</li>
+            <li data-en="1 revision per month" data-fr="1 révision par mois">1 revision per month</li>
+            <li data-en="Priority Telegram support" data-fr="Support Telegram prioritaire">Priority Telegram support</li>
+            <li data-en="Slack / email delivery" data-fr="Livraison Slack / email">Slack / email delivery</li>
+          </ul>
+          <a href="mailto:g@digisys.agency?subject=ClawHQ%20Pro%20Enquiry" class="cta-button" style="width: 100%;" data-en="Get Started" data-fr="Commencer">Get Started</a>
+        </div>
+        <div class="pricing-card">
+          <h3 data-en="Enterprise" data-fr="Entreprise">Enterprise</h3>
+          <div class="price">£799<span>/mo</span></div>
+          <p style="color: var(--text-light); font-size: 0.9rem;" data-en="Multi-agent system with CRM, Slack, and email integrations." data-fr="Système multi-agent avec intégrations CRM, Slack et email.">Multi-agent system with CRM, Slack, and email integrations.</p>
+          <ul>
+            <li data-en="Up to 5 agents" data-fr="Jusqu'à 5 agents">Up to 5 agents</li>
+            <li data-en="Dedicated bare metal" data-fr="Serveur dédié bare metal">Dedicated bare metal</li>
+            <li data-en="Unlimited revisions" data-fr="Révisions illimitées">Unlimited revisions</li>
+            <li data-en="Custom integrations" data-fr="Intégrations personnalisées">Custom integrations</li>
+            <li data-en="White-label options" data-fr="Options white-label">White-label options</li>
+          </ul>
+          <a href="mailto:g@digisys.agency?subject=ClawHQ%20Enterprise%20Enquiry" class="cta-button" style="width: 100%;" data-en="Contact Us" data-fr="Nous Contacter">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="case">
+    <div class="container">
+      <div class="case-study">
+        <div class="case-study-text">
+          <h3 data-en="Client Zero: Vivadom" data-fr="Client Zéro : Vivadom">Client Zero: Vivadom</h3>
+          <p data-en="Vivadom helps families find home care for elderly relatives in France. They needed consistent SEO content but didn't have time to write articles." data-fr="Vivadom aide les familles à trouver des soins à domicile pour leurs proches âgés en France. Ils avaient besoin de contenu SEO régulier mais pas le temps d'écrire des articles.">Vivadom helps families find home care for elderly relatives in France. They needed consistent SEO content but didn't have time to write articles.</p>
+          <p data-en="We built an autonomous article-writing agent that researches topics, analyzes competitors, and publishes-ready blog posts in French - twice a week." data-fr="Nous avons construit un agent de rédaction autonome qui recherche des sujets, analyse les concurrents et produit des articles prêts à publier en français - deux fois par semaine.">We built an autonomous article-writing agent that researches topics, analyzes competitors, and publishes-ready blog posts in French - twice a week.</p>
+          <div class="case-study-stats">
+            <div class="stat">
+              <div class="stat-number">1,500</div>
+              <div class="stat-label" data-en="words per article" data-fr="mots par article">words per article</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">2x</div>
+              <div class="stat-label" data-en="per week" data-fr="par semaine">per week</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">0</div>
+              <div class="stat-label" data-en="hours from Vivadom team" data-fr="heures de l'équipe Vivadom">hours from Vivadom team</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">€7.99</div>
+              <div class="stat-label" data-en="infra cost per month" data-fr="coût infra par mois">infra cost per month</div>
+            </div>
+          </div>
+        </div>
+        <div style="background: var(--bg-alt); border-radius: 12px; padding: 40px; border: 1px solid var(--border);">
+          <p style="font-style: italic; color: var(--text-light); margin-bottom: 20px;" data-en="&quot;ClawHQ built our content agent in 24 hours. Now we publish twice a week without touching a keyboard.&quot;" data-fr="&quot;ClawHQ a construit notre agent de contenu en 24 heures. Maintenant nous publions deux fois par semaine sans toucher un clavier.&quot;">"ClawHQ built our content agent in 24 hours. Now we publish twice a week without touching a keyboard."</p>
+          <p style="font-weight: 600;" data-en="Guillaume Justier, CEO Vivadom" data-fr="Guillaume Justier, PDG Vivadom">Guillaume Justier, CEO Vivadom</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" style="text-align: center;">
+    <div class="container">
+      <h2 data-en="Ready to Automate?" data-fr="Prêt à Automatiser ?">Ready to Automate?</h2>
+      <p class="section-subtitle" data-en="Book a free 15-minute audit. We'll identify the first task an AI agent can take off your plate." data-fr="Réservez un audit gratuit de 15 minutes. Nous identifierons la première tâche qu'un agent IA peut vous enlever.">Book a free 15-minute audit. We'll identify the first task an AI agent can take off your plate.</p>
+      <a href="mailto:g@digisys.agency?subject=ClawHQ%20Free%20Audit%20Request" class="cta-button" style="font-size: 1.1rem; padding: 16px 40px;" data-en="Book Free Audit" data-fr="Réserver un Audit Gratuit">Book Free Audit</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p style="margin-bottom: 16px;"><strong style="color: white; font-size: 1.25rem;">Claw<span style="color: var(--accent);">HQ</span></strong></p>
+      <p style="margin-bottom: 24px; font-size: 0.9rem;" data-en="Done-for-you AI agent agency. Built by operators who run real businesses." data-fr="Agence d'agents IA clés en main. Construite par des opérateurs qui gèrent de vraies entreprises.">Done-for-you AI agent agency. Built by operators who run real businesses.</p>
+      <p style="font-size: 0.8rem;"><a href="mailto:g@digisys.agency">g@digisys.agency</a> · <span data-en="London, UK" data-fr="Londres, Royaume-Uni">London, UK</span></p>
+      <p style="font-size: 0.75rem; margin-top: 16px; opacity: 0.6;">&copy; 2026 ClawHQ. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    let currentLang = 'en';
+    function toggleLang() {
+      currentLang = currentLang === 'en' ? 'fr' : 'en';
+      document.querySelectorAll('[data-en]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + currentLang);
+      });
+      document.querySelector('.lang-toggle').textContent = currentLang === 'en' ? 'EN / FR' : 'FR / EN';
+      document.documentElement.lang = currentLang;
+    }
+    if (navigator.language && navigator.language.startsWith('fr')) {
+      toggleLang();
+    }
+  </script>
+</body>
+</html>
